@@ -27,3 +27,7 @@ Requires Node.js 20 or newer.
     npm run test:debug    # step through
     npm run report        # open the HTML report
 
+## Author
+Mariam Zuberi
+Software Engineering student, SSUET
+10 PEARL INTERNSHIP TASK
