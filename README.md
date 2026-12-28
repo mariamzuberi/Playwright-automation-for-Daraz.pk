@@ -27,4 +27,3 @@ Requires Node.js 20 or newer.
     npm run test:debug    # step through
     npm run report        # open the HTML report
 
-Daraz is a live site, so its layout and products change. If a locator fails, update it in `pages/`.
